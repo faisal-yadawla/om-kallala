@@ -181,8 +181,8 @@
   /* Netlify shows a "Powered by Netlify" badge at the bottom-right on the free plan.
      Keep the sticky order bar clear of it instead of letting the badge cover the button. */
   @media (max-width:860px){
-    .sticky{bottom:calc(72px + env(safe-area-inset-bottom));inset-inline:10px;border:1px solid var(--gold-lt);border-radius:16px;padding:8px;box-shadow:0 14px 30px -18px rgba(74,18,32,.55)}
-    body{padding-bottom:calc(160px + env(safe-area-inset-bottom))}
+    body:has(#nl-badge-frame){padding-bottom:calc(160px + env(safe-area-inset-bottom))}
+    body:has(#nl-badge-frame) .sticky{bottom:calc(72px + env(safe-area-inset-bottom));inset-inline:10px;border:1px solid var(--gold-lt);border-radius:16px;padding:8px;box-shadow:0 14px 30px -18px rgba(74,18,32,.55)}
   }
   @media (prefers-reduced-motion:reduce){*{transition:none!important}}
 </style>
